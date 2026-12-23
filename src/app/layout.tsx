@@ -30,9 +30,6 @@ export const metadata: Metadata = {
   authors: [{ name: "maiano" }],
 
   metadataBase: new URL("https://sw-next-api.vercel.app"),
-  alternates: {
-    canonical: "/",
-  },
 
   robots: {
     index: true,

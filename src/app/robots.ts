@@ -8,6 +8,11 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/api"],
       },
+      {
+        userAgent: ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot"],
+        allow: "/",
+        disallow: ["/api"],
+      },
     ],
     sitemap: "https://sw-next-api.vercel.app/sitemap.xml",
   };
